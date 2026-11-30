@@ -965,8 +965,25 @@ Contains all evidence required to convert OS to Torrens and included deeds, docu
 - Primary Application Plans add 50,000 to the original number.
 - Housing comission Plans add 35,000 to the original number.
 
+= Title search, current title and crown grants
+== Crown Grants
+Are issued land from the crown. Ownership was proven by a document known as a crown grant. It includes the following:
+- Grantee
+- Date
+- Area
+- Description of land
+- Reservations - can include reservations of land within 100 feet to MHWM or reserving the bed of the river, or reserve minerals.
+- Signatures
+== Searching Old System Titles
+- Inspection of the Parish Map and/or other relevant plans to locate the land and scertain the particular crown grant of which the subject land forms part;
+- If the grant was made prior to the _Registration of Deeds Act 1825_ (commencing 16th November 1825) the search should be commenced in the Grants Register against the name of the grantee from the date of the grant;
+- If no conveyance of the subject land is found, the search should be continued in the Vendors Index until reference to the next conveyance is found;
+- If a conveyance chain is known, the search may be commenced at this point using the name of the transferee.
 
+= Rights and Interests in land (Including creation and types)
 
+For this section you should refer to definitions of the following terms:
+#term("Caveat"), #term("Writ"),#term("Memorandum"), #term("Easements"), #term("Restrictions"), #term("Covenants"), #term("Profit a Prendre"), #term("Riparian Rights to Water"),  #term("Drainage Rights"),  #term("Rights of Support of Land"), #term("Equitable Interests"),
 
 
 

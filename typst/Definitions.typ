@@ -121,3 +121,24 @@ A caution on title may be removed by the following:
   
 Limited Title does not affect any dealing with property; however, the limitation can be removed upon submitting a plan of survey which defines the land’s boundaries.
 ]
+
+#definition("Caveat")[
+  A caveat is a form of statutory injunction provided for under the Real Property Act 1900 recording a claim to an estate or interest in land. A caveat prevents the registration of dealings and/or plans (except for certain statutory exceptions and any specifically permitted dealings).
+
+The party that records a caveat on title is known as the ‘caveator’.
+
+Only those claiming an eligible estate or interest in the land can record a caveat on title. If a caveat is lodged without reasonable cause, the caveator may be liable to pay compensation to any person who suffers a pecuniary loss as a result.
+
+Caveats may be lodged in several circumstances, including (but not limited) to:
+    - protect an interest under a contract for sale (purchaser’s caveat);
+    - secure a loan. A bank or other lender can place a caveat on title to make others aware of their financial interest in the property;
+    - protect an interest such as a lease or mortgage which has not been registered;
+    - prevent the registration of a delimitation plan;
+    - protect an estate or interest in land that cannot be protected immediately by the registration of another dealing like a transfer or mortgage, eg a beneficial interest in a trust.
+]
+
+#definition("Writ")[
+A writ is a formal written order issued by a court or other legal authority directing a person to perform or refrain in performing a specific act.
+
+Note that a writ issued by a Court does not create an interest in land: see section 105(1) Real Property Act 1900. A writ cannot be recorded on the common property folio of a strata scheme (section 32(4) Strata Schemes Development Act 2015). 
+]
