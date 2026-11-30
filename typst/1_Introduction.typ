@@ -1,4 +1,5 @@
 #import "lib.typ": ieee, definition, term
+#import "diagrams/primary-applications.typ": primary-application-figures
 #import "@preview/fletcher:0.5.8" as fletcher: diagram, node, edge
 #import "@preview/gantty:0.4.0": gantt
 #import "@preview/lilaq:0.5.0" as lq 
@@ -918,7 +919,63 @@ the table below.
 
 == Charting Maps
  - Charting maps include regional Parish Maps, Town Maps, Status Branch Parish Maps and NSW Land Registry Services Charting Maps. Charting maps act as an index to locate title related records and may contain other information such as an original grantee name (and occasionally a date), references to volume and folio numbers (reference to title) and #term("Primary Application")s. 
- - Subdivisions are noted with a asd
+ - Events (Subdivisions) are noted with a number. Numbers coloured red are events which have occurred after the creation of the latest version of the sheet:
+
+  - Event (H) - Historical Information (Prior DPs or other)
+  - Event (C) - Compiled Plan (No Survey Information)
+  - Event (CA) - Conversion Action (No survey - just a LPI reference of a conversion of Old System Deed to Torrens Title)
+  - Real Property (Torrens) boundaries highliighted with a dotted patten.
+
+== Crown Plans AKA Portion Plans
+- Define sections of land, reserves, roads, ect.
+
+== Town and Village Maps
+- Show details similar to a parish mpa but on a larger scale. They usually show DP numbers if subdivied into allotments.
+- When village and parish maps became congested, they were divided into larger scale plans prepared by the *Valuer Generals Department (VG Sheets)*. These were used for charting purposes and filed accoring to the LGA in which they were located.
+
+== Reference Sheets
+- Covered metropolitan Sydney and other densely populated areas. Updates ceased in 2002 due to the introduction of the CRE.
+
+== Central Mapping Authority (CMA)
+
+- Showed up to date subdivision patters as they were amended every time a plan was submitted. *County, parish and town maps* became index maps to the CMA system.
+
+== Cadastral Records Enquiry (CRE)
+- Contains all cadastral information from September 2002. For all enquiries prior to this date, generally refer to the charting maps. The CRE is a digital system and is the current system used by the NSW Land Registry Services to record and maintain all cadastral information.
+
+== Wells, Norton and Armstrong plans
+ - Cover developed areas from early 19th century surveyors. These have been allocated DP numbers.
+ #text("Find more information about this. Maybe provide an example???",
+  fill:red )
+
+== Estate Cards
+- Some old system deeds refer only to estate names. These have been allocated DP numbers. 
+#text("Find more information about this. Maybe provide an example???",
+  fill:red )
+
+== Primary Applications
+Contains all evidence required to convert OS to Torrens and included deeds, documents to support the title back to the original crown grant plus a plan of survey. The diagram below shows the primary application number on various plans. See more information about primary applications in #term("Primary Application").
+#primary-application-figures()
+
+== Re-cataloguing of plans
+ - Miscellaneous Plans of Subdivision Real Property (MPS RP) and Miscellaneous Plans of Subdivision Old System (MPS OS) were re-catalogued into the Deposited Plan series. 
+  - MPS RP add 30,000 to the original number.
+- Miscellaneous Plans of Subdivision Old System (MPS OS) add 150,00 to the original number.
+- Registered Plans (RP) add 37,000 to the original number.
+- Primary Application Plans add 50,000 to the original number.
+- Housing comission Plans add 35,000 to the original number.
+
+
+
+
+
+
+
+
+
+
+
+
 
 #pagebreak()
 #include "Definitions.typ"

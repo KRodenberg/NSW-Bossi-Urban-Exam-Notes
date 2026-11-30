@@ -30,6 +30,7 @@ typst/
   Definitions.typ                Definition headings and linked terms
   2_Appendicies.typ               Embedded-index appendix
   lib.typ                        Layout and bibliography/heading rules
+  diagrams/*.typ                 Native vector figures and reusable drawings
   heading text.typ               Existing heading reference source
   typst.toml                     Bundled ribbon helper package manifest
   src/*.typ                      Ribbon diagram helpers

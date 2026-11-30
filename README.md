@@ -52,6 +52,7 @@ See [the appendix instructions](docs/APPENDIX_README.txt) for details.
 | `typst/Definitions.typ` | Definitions and term links |
 | `typst/2_Appendicies.typ` | Final A4 appendix and embedded file attachments |
 | `typst/lib.typ` | Layout, heading numbering, bibliography and helpers |
+| `typst/diagrams/` | Native Typst vector diagrams used in figures |
 | `typst/src/`, `typst/typst.toml` | Bundled ribbon-diagram helper package |
 | `Appendicies/images/` | All PNG figures used by the document |
 | `Appendicies/documents/` | Supporting reference PDFs |
