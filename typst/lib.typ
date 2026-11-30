@@ -59,7 +59,11 @@
 ) = {
   
   // Set document metadata.
-  set document(title: "Street-level Canopy Coverage and Canopy Height Assessment Using ArcPY", author: authors.map(author => author.name), description: "This document is submitted in partial fulfillment of the requirements for the degree of B.Surveying. Published in Typst (https://github.com/typst/typst)")
+  set document(
+    title: title,
+    author: authors.map(author => author.name),
+    description: "Study notes for the NSW BOSSI Urban Registration Examination.",
+  )
 
   // Set the body font.
   // As of 2024-08, the IEEE LaTeX template uses wider interword spacing
@@ -173,7 +177,9 @@
   // Style bibliography.
   show std.bibliography: set text(10pt)
   show std.bibliography: set block(spacing: 1em)
-  set std.bibliography(title: text(12pt)[References])
+  // Use a normal numbered heading below, so the outline inherits its own
+  // font size instead of carrying an explicitly enlarged bibliography title.
+  set std.bibliography(title: none)
 
 
 
@@ -260,8 +266,10 @@
   body
 
   // Display bibliography.
-  bibliography
-
+  if bibliography != none and bibliography != [] {
+    heading(level: 1)[References]
+    bibliography
+  }
   // Display Appendix
   appendix
   

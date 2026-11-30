@@ -1,0 +1,4 @@
+# Published documents and source image/data assets use binary diffs.
+*.pdf binary
+*.png binary
+*.xlsx binary

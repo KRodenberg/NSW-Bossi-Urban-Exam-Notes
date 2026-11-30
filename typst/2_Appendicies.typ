@@ -1,4 +1,4 @@
-#let index-info = json("Appendicies/plan-cross-reference-index.json")
+#let index-info = json("/Appendicies/data/plan-cross-reference-index.json")
 
 #pagebreak()
 #set page(paper: "a4", columns: 1)
@@ -76,14 +76,15 @@ the full dataset.
 Source: NSW Land Registry Services, #index-info.source_version.
 
 #pdf.attach(
-  "plan-cross-reference-index.xlsx",
+  "/plan-cross-reference-index.xlsx",
+  read("/Appendicies/data/plan-cross-reference-index.xlsx", encoding: none),
   mime-type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
   relationship: "supplement",
   description: "Original NSW LRS Plan Cross-Reference Index workbook",
 )
 #pdf.attach(
-  "plan-cross-reference-index.html",
-  read("Appendicies/plan-cross-reference-index.html", encoding: none),
+  "/plan-cross-reference-index.html",
+  read("/Appendicies/data/plan-cross-reference-index.html", encoding: none),
   mime-type: "text/html",
   relationship: "supplement",
   description: "Offline searchable index containing every workbook record",

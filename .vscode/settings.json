@@ -1,0 +1,6 @@
+{
+    "tinymist.exportPdf": "onSave",
+    "tinymist.rootPath": "${workspaceFolder}",
+    "tinymist.outputPath": "$root/Urban Registration Exam Notes",
+    "tinymist.typstExtraArgs": ["typst/main.typ"]
+}

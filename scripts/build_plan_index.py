@@ -99,13 +99,13 @@ def read_index(workbook):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--workbook", type=Path, default=ROOT / "plan-cross-reference-index.xlsx")
-    parser.add_argument("--output", type=Path, default=ROOT / "Appendicies")
+    parser.add_argument("--workbook", type=Path, default=ROOT / "Appendicies/data/plan-cross-reference-index.xlsx")
+    parser.add_argument("--output", type=Path, default=ROOT / "Appendicies/data")
     args = parser.parse_args()
     rows, metadata = read_index(args.workbook)
     payload = json.dumps(rows, ensure_ascii=True, separators=(",", ":")).encode("utf-8")
     packed = base64.b64encode(gzip.compress(payload, mtime=0)).decode("ascii")
-    template = (ROOT / "scripts/plan_index_template.html").read_text(encoding="utf-8")
+    template = (ROOT / "scripts/templates/plan_index_template.html").read_text(encoding="utf-8")
     # JSON is placed in inert script elements. Escape '<' so source text cannot
     # terminate those elements if a later workbook contains HTML-like text.
     meta_json = json.dumps(metadata, ensure_ascii=True).replace("<", "\\u003c")

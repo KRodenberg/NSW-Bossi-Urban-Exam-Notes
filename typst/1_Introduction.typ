@@ -160,7 +160,7 @@ A new folio was created:
 == The Mapping Index
  - 141 Counties, 7515 Parishes
  #figure(
-   image("land titling pyramid.png", width: 50%),caption: [The system of land titling in NSW is a pyramidal system. Data on plans has a spatial relationship, and so we must look at charting plans to obtain the full surrounding search for a survey] 
+   image("/Appendicies/images/land titling pyramid.png", width: 50%),caption: [The system of land titling in NSW is a pyramidal system. Data on plans has a spatial relationship, and so we must look at charting plans to obtain the full surrounding search for a survey] 
  )
 
 == County Maps
@@ -174,7 +174,7 @@ County maps show:
 - Roads.
 - Topographical features.
 
-#figure( image("countymap.png")
+#figure( image("/Appendicies/images/countymap.png")
 ,caption: [Example of a County Map with noted features]  
   )
 == Town maps
@@ -190,7 +190,7 @@ When it became difficult to record further information on the town maps they wer
 
 No town or village map has been updated since 1991.
 
-  #figure( image("townmap.png")
+  #figure( image("/Appendicies/images/townmap.png")
 ,caption: [Example of a Town Map with noted features]  
   )
 
@@ -207,12 +207,12 @@ No town or village map has been updated since 1991.
   - The volume and folio shown in red for a portion was the title reference issued when the portion was alienated from the crown. Pencil notes don't become confirmed until added in pen.
   - CS (followed by a correspondence number) is correspondence. If correspondence doesnt match the CP or CL date, this is usually because the surveyor had to return and resurvey due to errors, etc. This means a new title deed was issued at the CS date. We can get maps from the conditional sales branch correspondence;
   - If the property was mortgaged, the mortgagee name will be shown on the parish map.
-  #figure( image("parishmap.png"),caption: [Example of a Parish Map with noted features]  
+  #figure( image("/Appendicies/images/parishmap.png"),caption: [Example of a Parish Map with noted features]  
   )
 
  - The Volume and Folio shown in red for Portion 34 (in this instance) Vol 12947 Fol 146 was the titl rereference issued when the portion was alienated from the Crown.The title reference for Portion 34 is 34/750532 (see the red stamp in the top left corner of the map for the administrative number for each parish, county and town map). The DP series numbered 750000, 758000 and 765000 series are administrative numbers not physical plans. To order a copy of the subdivision plan you need to use the Crown plan number. For Portion 34 the Crown plan number is B4237–1765. The small number 1765 is shown under the parish numbers used schedule shown. No parish map has been updated since 1991. Historical charting maps can be searched through Historical Land Records Viewer.
 
-   #figure( image("smallnumbertable.png", width: 60%),caption: [Example of a Parish number schedule. The first column is the portion number, the second column is the catalog number. In our example, Portion 34 is Cat 4237]  
+   #figure( image("/Appendicies/images/smallnumbertable.png", width: 60%),caption: [Example of a Parish number schedule. The first column is the portion number, the second column is the catalog number. In our example, Portion 34 is Cat 4237]  
   )
 
 
@@ -298,7 +298,7 @@ No town or village map has been updated since 1991.
 
   
 #figure(
-  image("img-2026-11-24 19.31.15.png", width: 40%),
+  image("/Appendicies/images/img-2026-11-24 19.31.15.png", width: 40%),
   caption: [Example of a
 miscellaneous plan notation within Wallarah Parish map - "MS 7065 Mdr". Using the table the plan to search would be 7065-3070],
 ) <fig:MSplanexample>
@@ -918,7 +918,7 @@ the table below.
 
 == Charting Maps
  - Charting maps include regional Parish Maps, Town Maps, Status Branch Parish Maps and NSW Land Registry Services Charting Maps. Charting maps act as an index to locate title related records and may contain other information such as an original grantee name (and occasionally a date), references to volume and folio numbers (reference to title) and #term("Primary Application")s. 
- - Subdivisions are noted with a 
+ - Subdivisions are noted with a asd
 
 #pagebreak()
 #include "Definitions.typ"

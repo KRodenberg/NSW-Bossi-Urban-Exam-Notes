@@ -2,56 +2,80 @@
 
 Typst study notes for the NSW BOSSI Urban Registration Examination.
 
-The document starts at `main.typ`. Its final A4 appendix contains an embedded,
-offline plan cross-reference index with 541,928 records, together with the
-original NSW Land Registry Services workbook.
+**[Read Urban Registration Exam Notes.pdf](Urban%20Registration%20Exam%20Notes.pdf)**
 
-## Build the document
+The published PDF sits beside this README and is tracked in Git. Its final
+A4 appendix embeds the complete offline plan cross-reference index with
+541,928 records and the original NSW Land Registry Services workbook.
 
-Use Typst 0.15.1 or later:
+## Build and save
 
-```sh
-typst compile main.typ main.pdf
-```
-
-The generated `main.pdf` is ignored by Git because Tinymist can regenerate it
-on save. The reference PDFs in `Appendicies/` remain tracked.
-
-If you replace `plan-cross-reference-index.xlsx`, regenerate its browser index
-and metadata before compiling:
+Use Typst 0.15.1 or later. From the repository root:
 
 ```sh
-python3 scripts/build_plan_index.py
-typst compile main.typ main.pdf
+python3 scripts/build_document.py
 ```
 
-The builder uses only Python's standard library. The generated HTML and JSON
-are tracked because Typst reads them when building the PDF. Readers can share
-the compiled PDF on its own and extract the HTML from its Attachments panel.
-See [APPENDIX_README.txt](APPENDIX_README.txt) for details.
+Or invoke Typst directly:
 
-## Project files
+```sh
+typst compile --root . typst/main.typ "Urban Registration Exam Notes.pdf"
+```
 
-| File or folder | Purpose |
+Open the repository root in VSCodium or VS Code with Tinymist installed.
+The tracked `.vscode/settings.json` selects `typst/main.typ` as the entry
+file and exports **Urban Registration Exam Notes.pdf** at the repository
+root whenever you save. Open the relocated entry file after updating;
+reload the editor window if an old preview still targets the former path.
+The default editor build task runs the same Python build command.
+
+Saving updates the local PDF. Commit and push the PDF with the source changes
+to publish the updated edition on GitHub; saving alone does not push commits.
+
+If the workbook changes, regenerate its HTML and metadata as part of the build:
+
+```sh
+python3 scripts/build_document.py --refresh-index
+```
+
+Both build scripts use only Python's standard library. The generated HTML
+and JSON are tracked because Typst reads them when building the PDF. Readers
+can share the PDF on its own and save the HTML from its Attachments panel.
+See [the appendix instructions](docs/APPENDIX_README.txt) for details.
+
+## Folder structure
+
+| Path | Purpose |
 | --- | --- |
-| `main.typ` | Document entry point and template configuration |
-| `1_Introduction.typ` | Main examination notes |
-| `Definitions.typ` | Definitions referenced throughout the notes |
-| `2_Appendicies.typ` | Plan cross-reference appendix and PDF attachments |
-| `lib.typ` | Document layout and definition helpers |
-| `refs.bib` | Bibliography |
-| `Appendicies/` | Reference documents and generated offline index |
-| `scripts/` | Index generator and HTML template |
+| `typst/main.typ` | Document entry point, title and included sections |
+| `typst/1_Introduction.typ` | Main examination notes |
+| `typst/Definitions.typ` | Definitions and term links |
+| `typst/2_Appendicies.typ` | Final A4 appendix and embedded file attachments |
+| `typst/lib.typ` | Layout, heading numbering, bibliography and helpers |
+| `typst/src/`, `typst/typst.toml` | Bundled ribbon-diagram helper package |
+| `Appendicies/images/` | All PNG figures used by the document |
+| `Appendicies/documents/` | Supporting reference PDFs |
+| `Appendicies/data/` | Source XLSX and generated offline index HTML/JSON |
+| `references/` | Bibliography (`refs.bib`) and citation style (`.csl`) |
+| `scripts/` | PDF and plan-index builders |
+| `scripts/templates/` | Source HTML template for the browser index |
+| `docs/` | Reader and maintenance instructions |
+| `.vscode/` | Shared Tinymist settings and build task |
+| `AGENTS.md` | Project map and verification guidance for coding agents |
 
-## Working locally and in the Typst web app
+Build with the repository root as the Typst root. Asset paths such as
+`/Appendicies/images/countymap.png` and `/references/refs.bib` are relative
+to that root; imports among Typst source files remain relative to `typst/`.
+The original spelling `Appendicies` is retained in paths.
 
-Pull the latest changes before editing. Commit local work before merging
-changes from another editor, inspect overlapping edits, and compile before
-pushing. Use separate branches for changes that need review, and avoid force
-pushes to the shared branch.
+## Collaboration
 
-To use this repository online, create a Typst project by importing the GitHub
-repository through [Typst Git Sync](https://typst.app/docs/web-app/git-sync/).
-If an existing online project contains different edits, export a backup and
-merge those edits before switching to the imported project. Keep the original
-online project until both versions have been reconciled.
+Pull before editing. Preserve uncommitted work, review overlapping changes,
+and build the PDF before committing. Include the updated PDF in the commit
+and use ordinary pushes to the shared branch.
+
+For [Typst Git Sync](https://typst.app/docs/web-app/git-sync/), import the
+repository root and select `typst/main.typ` as the main file. Export a backup
+and reconcile differing edits before switching an existing online project.
+The ignored `Merge changes do not upload to github/` folder is local import
+material and must not be uploaded.

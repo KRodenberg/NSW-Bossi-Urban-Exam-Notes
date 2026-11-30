@@ -28,7 +28,7 @@
 #show: ieee.with(
   subtitleheading: [
     #smallcaps[
-         #text("Survey Urban Examination Notes", size: 12pt, tracking: 2pt)
+         #text("Survey BOSSI Urban Examination Notes", size: 12pt, tracking: 2pt)
         ]
   ],
   title: [Urban Registration Exam Notes],
@@ -47,9 +47,8 @@
     ),
     
   ),
-  // The local CSL keeps the Harvard format and appends each entry's
-  // BibTeX `note` field to its bibliography reference.
-  bibliography: bibliography("refs.bib", style: "harvard-cite-them-right-notes.csl"),
+  bibliography: bibliography("/references/refs.bib", style:"/references/harvard-cite-them-right-notes.csl"),
+  appendix: include "2_Appendicies.typ",
   figure-supplement: [Figure.],
 
 
@@ -61,7 +60,7 @@
 
 
 #set page(numbering: none)
-
+#show link: underline 
 #pagebreak()
 
 //Set Page Numbering
@@ -73,4 +72,5 @@
 
 // Include all pages below
   #include "1_Introduction.typ"
+
 

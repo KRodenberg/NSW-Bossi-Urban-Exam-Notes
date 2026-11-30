@@ -1,5 +1,6 @@
-# Tinymist regenerates the main PDF on save. Keep source appendix PDFs tracked.
+# Ignore legacy/accidental exports. Urban Registration Exam Notes.pdf is tracked.
 /main.pdf
+/typst/*.pdf
 
 # Local working copies retained for reconciling online edits.
 /Merge changes do not upload to github/
