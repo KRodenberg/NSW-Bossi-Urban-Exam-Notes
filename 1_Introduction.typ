@@ -159,6 +159,9 @@ A new folio was created:
  
 == The Mapping Index
  - 141 Counties, 7515 Parishes
+ #figure(
+   image("land titling pyramid.png", width: 50%),caption: [The system of land titling in NSW is a pyramidal system. Data on plans has a spatial relationship, and so we must look at charting plans to obtain the full surrounding search for a survey] 
+ )
 
 == County Maps
 The largest territorial divisions of land were called counties and the first county in NSW was named Cumberland by Governor Phillip on the birthday of King George III in June 1788. Over the next 60 years NSW was further subdivided into a total of 141 counties.
@@ -833,6 +836,89 @@ On other reference maps coloured edgings are used to easily distinguish boundari
   ],
 ) <tab:crown-holdings-reserves>
 
- 
+
+
+
+== Blue Book Index (plan cross reference index)
+
+As the system of land records developed in NSW, multiple systems
+of storage and indexing of plans were used. Significant reform
+was brought about with the commencement of the Conveyancing
+Act Regulation 1961 commencing 23 January 1961. After this date
+no further entries were made in the Miscellaneous Plan of Survey
+(MPS) register. All new plans lodged after 23 January 1961 had to
+be presented in a plan form and not attached to any dealing. This
+new Deposited Plan series started with DP200001. Having closed
+many of these registers and having them then static allowed for the
+re-indexing of old registers into the new Deposited Plan system. The
+indexing of these various systems was eventually consolidated into
+four volumes known as the blue book index due to their blue binding.
+
+The index is stored as an excel workbook. The current and only
+version of the index is version 1 dated 15 November 2019. There are
+over half a million records all stored in DP number order. Each DP
+number has a description of the record and a reference number.
+Using the spreadsheet is as simple as using “Find” to search for the
+number you have relevant to the category of record. A list of all the
+categories and the corresponding number of entries is contained in
+the table below.
+
+*The complete Blue Book index is attached inside this PDF. See #link(<appendix-plan-index>)[Appendix A: Plan cross-reference index] for instructions on opening and searching it.*
+
+#figure(
+  caption: [Blue Book record types and conversion to Deposited Plan series.],
+
+  block(
+    width: 70%,
+    table(
+      columns: (2.6fr, 1fr, 1.4fr),
+
+      align: left + horizon,
+
+      inset: (x: 4pt, y: 4pt),
+
+      stroke: (x, y) => if y <= 1 {
+        (top: 0.5pt)
+      },
+
+      fill: (x, y) => if y == 15 {
+        rgb("#dddddd")
+      } else if y > 0 and calc.rem(y, 2) == 0 {
+        rgb("#efefef")
+      },
+
+      table.header(
+        [*Record Type*],
+        [*No. of records*],
+        [*Conversion to DP series*],
+      ),
+
+      [Application Roll Plan], [336], [n/a],
+      [Balance Order], [1815], [n/a],
+      [Crown Authority Plan (CA)], [46(47)], [n/a],
+      [Dealing], [248496], [n/a],
+      [Housing Commission Plan (HC)], [1911], [35,000],
+      [Litho (L)], [64368], [n/a],
+      [Miscellaneous Plan of Subdivision (O.S)], [15015], [150,000],
+      [Miscellaneous Plan of Subdivision (R.P)], [119208], [300,000],
+      [Old Series Dealing], [43855], [n/a],
+      [Old Series Transmission Application], [335], [n/a],
+      [Primary Application (PA)], [38136], [50,000],
+      [Registered Plan], [2469], [(239 onwards 37,000)],
+      [Renumbered Plan], [5150], [n/a],
+      [Roll Plan], [787], [n/a],
+
+      table.hline(stroke: 0.5pt),
+      [*Total Blue Book Records*], [*541928*], [],
+      table.hline(stroke: 0.5pt),
+    ),
+  ),
+) <tab:blue-book-records>
+
+
+== Charting Maps
+ - Charting maps include regional Parish Maps, Town Maps, Status Branch Parish Maps and NSW Land Registry Services Charting Maps. Charting maps act as an index to locate title related records and may contain other information such as an original grantee name (and occasionally a date), references to volume and folio numbers (reference to title) and #term("Primary Application")s. 
+ - Subdivisions are noted with a 
+
 #pagebreak()
 #include "Definitions.typ"
