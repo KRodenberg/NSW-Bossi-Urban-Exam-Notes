@@ -1,0 +1,20 @@
+# Tinymist regenerates the main PDF on save. Keep source appendix PDFs tracked.
+/main.pdf
+
+# Local account, agent and environment files.
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+.venv/
+venv/
+
+# Python caches and temporary editor files.
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db

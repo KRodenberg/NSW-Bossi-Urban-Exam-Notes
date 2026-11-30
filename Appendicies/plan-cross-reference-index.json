@@ -1,0 +1,56 @@
+{
+  "row_count": 541928,
+  "row_count_display": "541,928",
+  "columns": [
+    "PLANLABEL",
+    "DESCRIPTION",
+    "REFERENCE"
+  ],
+  "source_filename": "plan-cross-reference-index.xlsx",
+  "source_version": "v.1 (15 Nov 2019)",
+  "source_notice": "Whilst reasonable care has been taken to prepare the Plan Cross-Reference Index, NSW Land Registry Services does not guarantee its accuracy or completeness. The Plan Cross -Reference Index is made available on the understanding that NSW Land Registry Services will have no liability whatsoever to users for any loss, damage, cost or expense whether direct, indirect consequential or special, incurred by, or arising by reason of, any person using or relying on the Plan Cross -Reference Index.  Users will be responsible for making their own assessment and should verify all relevant information with their own professional advisers.",
+  "source_sha256": "65b238bb2594695f3d65bcac8203c3df753c4593fc805e506f36f7634611d39a",
+  "record_types": {
+    "APPLICATION ROLL PLAN": 336,
+    "BALANCE ORDER": 1815,
+    "CROWN AUTHORITY PLAN": 47,
+    "DEALING": 248496,
+    "HOUSING COMMISSION PLAN": 1911,
+    "LITHO": 64368,
+    "MISCELLANEOUS PLAN OF SUBDIVISION (O.S)": 15015,
+    "MISCELLANEOUS PLAN OF SUBDIVISION (R.P)": 119208,
+    "OLD SERIES DEALING": 43855,
+    "OLD SERIES TRANSMISSION APPLICATION": 335,
+    "PRIMARY APPLICATION": 38136,
+    "REGISTERED PLAN": 2469,
+    "RENUMBERED PLAN": 5150,
+    "ROLL PLAN": 787
+  },
+  "preview_rows": [
+    [
+      "DP15",
+      "LITHO",
+      "55113"
+    ],
+    [
+      "DP611",
+      "LITHO",
+      "17"
+    ],
+    [
+      "DP1114",
+      "LITHO",
+      "66"
+    ],
+    [
+      "DP1182",
+      "LITHO",
+      "24"
+    ],
+    [
+      "DP1582",
+      "LITHO",
+      "280"
+    ]
+  ]
+}

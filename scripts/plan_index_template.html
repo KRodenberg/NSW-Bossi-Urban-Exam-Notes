@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search the NSW LRS historical plan cross-reference index offline.">
+  <title>Plan cross-reference index</title>
+  <style>
+    :root { color-scheme: light; --ink: #172b3b; --muted: #4c5c69; --line: #ccd4da; --paper: #fff; --surface: #f1f4f6; --accent: #174f78; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--surface); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+    ::selection { background: #c9e3f4; color: #102c42; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { color: #102c42; }
+    main { max-width: 76rem; margin: auto; padding: 2rem; }
+    header { margin-bottom: 1.75rem; }
+    h1 { margin: 0 0 .5rem; font-size: 1.75rem; line-height: 1.2; font-weight: 650; text-wrap: balance; }
+    p { margin: .5rem 0; max-width: 72ch; }
+    .muted, .help { color: var(--muted); }
+    .help { font-size: .875rem; }
+    form { display: grid; grid-template-columns: minmax(15rem, 2fr) minmax(10rem, 1fr) minmax(13rem, 1fr); gap: 1rem; align-items: end; }
+    label { display: block; font-size: .875rem; font-weight: 600; }
+    input[type="search"], select { display: block; margin-top: .375rem; width: 100%; min-height: 2.75rem; border: 1px solid #8496a4; border-radius: .25rem; background-color: var(--paper); color: var(--ink); font: inherit; font-size: 1rem; padding: .5rem .75rem; caret-color: var(--accent); }
+    select { appearance: none; padding-right: 2.25rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23172b3b' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .75rem center; }
+    input:hover, select:hover { border-color: var(--accent); }
+    input:disabled, select:disabled, button:disabled { opacity: .65; cursor: wait; }
+    .options { display: flex; align-items: center; gap: 1.5rem; margin: .75rem 0 1.25rem; }
+    .check { display: inline-flex; align-items: center; gap: .5rem; font-weight: 400; }
+    input[type="checkbox"] { accent-color: var(--accent); width: 1.125rem; height: 1.125rem; margin: 0; }
+    button { border: 1px solid #8496a4; border-radius: .25rem; padding: .375rem .75rem; min-height: 2.5rem; color: var(--ink); background: var(--paper); font: inherit; font-size: .875rem; cursor: pointer; }
+    button:hover { background: #e1eaf0; border-color: var(--accent); }
+    button:active { background: #cadce8; }
+    .result-bar { display: flex; justify-content: space-between; gap: .5rem 1rem; flex-wrap: wrap; margin: .75rem 0; font-size: .875rem; font-variant-numeric: tabular-nums; }
+    #status { font-weight: 600; }
+    .table-frame { border: 1px solid var(--line); background: var(--paper); }
+    .column-head, .data-row { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(16rem, 3fr) minmax(8rem, 1.3fr); align-items: center; min-width: 38rem; }
+    .column-head { height: 2.75rem; background: #e5ebef; font-size: .875rem; font-weight: 650; border-bottom: 1px solid var(--line); }
+    .column-head > div, .data-row > div { padding: 0 1rem; }
+    #viewport { height: 55vh; min-height: 16rem; max-height: 44rem; overflow: auto; position: relative; overscroll-behavior: contain; }
+    #spacer { position: relative; min-width: 38rem; }
+    #rows { position: absolute; top: 0; left: 0; right: 0; }
+    .data-row { height: 40px; font-size: 1rem; border-bottom: 1px solid #e5e9ed; font-variant-numeric: tabular-nums; }
+    .data-row:nth-child(even) { background: #f6f8fa; }
+    .data-row:hover { background: #e9f2f8; }
+    .data-row > div { white-space: nowrap; }
+    .data-row > div:nth-child(2) { font-size: .875rem; }
+    #empty { padding: 2rem 1rem; }
+    [hidden] { display: none !important; }
+    .head-scroll { overflow: hidden; }
+    .table-help { display: none; }
+    #error { color: #8d241c; font-weight: 600; }
+    footer { margin-top: 1.5rem; font-size: .875rem; color: var(--muted); }
+    footer p { max-width: 85ch; }
+    details { margin-top: 1rem; }
+    summary { cursor: pointer; color: var(--accent); width: fit-content; }
+    .downloads { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1rem; }
+    @media (max-width: 44rem) {
+      main { padding: 1.25rem 1rem; }
+      h1 { font-size: 1.5rem; }
+      form { grid-template-columns: 1fr 1fr; gap: .75rem; }
+      .search-group { grid-column: 1 / -1; }
+      .options { justify-content: space-between; gap: .75rem; }
+      #viewport { height: 52vh; }
+      .table-help { display: block; }
+    }
+    @media (max-width: 25rem) { form { grid-template-columns: 1fr; } }
+    @media print {
+      body { background: white; }
+      main { padding: 0; }
+      form, .options, .downloads { display: none; }
+      #viewport { height: 15cm; min-height: 0; overflow: hidden; }
+      footer::before { content: "Printed view shows only the currently displayed rows. Open the HTML file to search the full index."; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Plan cross-reference index</h1>
+    <p>Find the current deposited plan number for a historical plan reference.</p>
+    <p class="muted" id="source">NSW Land Registry Services</p>
+  </header>
+  <form id="filters" role="search" aria-label="Search the full plan index">
+    <div class="search-group">
+      <label for="query">Plan number or historical reference</label>
+      <input id="query" type="search" placeholder="For example, 55113 or DP15" autocomplete="off" aria-describedby="search-help" disabled>
+    </div>
+    <div>
+      <label for="field">Search in</label>
+      <select id="field" disabled>
+        <option value="all">All columns</option>
+        <option value="0">Plan number</option>
+        <option value="2">Historical reference</option>
+        <option value="1">Record type</option>
+      </select>
+    </div>
+    <div>
+      <label for="kind">Record type</label>
+      <select id="kind" disabled><option value="">All record types</option></select>
+    </div>
+  </form>
+  <div class="options">
+    <label class="check" for="exact"><input id="exact" type="checkbox" form="filters" disabled> Match the whole value</label>
+    <button id="clear" type="button" disabled>Clear filters</button>
+  </div>
+  <p class="help" id="search-help">Search covers every entry, including rows outside the view. Use Ctrl+F or ⌘F to focus this search.</p>
+  <p id="error" role="alert" hidden></p>
+  <div class="result-bar">
+    <span id="status" role="status" aria-live="polite">Loading the full index…</span>
+    <span id="range"></span>
+  </div>
+  <div class="table-frame" role="table" aria-label="Plan cross-reference results" aria-colcount="3" aria-rowcount="1" id="table">
+    <div class="head-scroll" id="head-scroll" role="rowgroup">
+      <div class="column-head" role="row" aria-rowindex="1">
+        <div role="columnheader">Plan number</div>
+        <div role="columnheader">Record type</div>
+        <div role="columnheader">Historical reference</div>
+      </div>
+    </div>
+    <div id="viewport" role="rowgroup" tabindex="0" aria-label="Scrollable results. Use arrow keys, Page Up, Page Down, Home or End.">
+      <div id="spacer"><div id="rows"></div></div>
+      <p id="empty" hidden>No entries match. Try part of the reference, turn off whole-value matching, or clear the record-type filter.</p>
+    </div>
+  </div>
+  <p class="help table-help">Scroll the table sideways to see all three columns.</p>
+  <footer>
+    <p>Plan number is the current DP number. Record type describes the historical document. Historical reference is its former number.</p>
+    <p>This file works offline. Search runs on your device. Searches in the accompanying PDF do not include this index.</p>
+    <div class="downloads">
+      <button id="download" type="button" disabled>Download all records as CSV</button>
+      <span>The original workbook is attached to the accompanying PDF.</span>
+    </div>
+    <details>
+      <summary>Source and use</summary>
+      <p id="notice"></p>
+    </details>
+  </footer>
+  <noscript><p>Enable JavaScript to search this index, or open plan-cross-reference-index.xlsx in a spreadsheet application.</p></noscript>
+</main>
+<script id="metadata" type="application/json">@@METADATA@@</script>
+<script id="index-data" type="application/octet-stream">@@INDEX_DATA@@</script>
+<script id="worker-code" type="text/plain">
+  let data = [], matches = null, generation = 0;
+  self.onmessage = async ({ data: message }) => {
+    try {
+      if (message.type === 'init') {
+        const binary = atob(message.payload);
+        const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+        const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+        data = JSON.parse(await new Response(stream).text());
+        self.postMessage({ type: 'ready', total: data.length });
+      } else if (message.type === 'search') {
+        generation = message.generation;
+        const query = message.query.trim().toLowerCase();
+        const tokens = query.split(/\s+/).filter(Boolean);
+        const field = message.field === 'all' ? null : Number(message.field);
+        if (!query && !message.kind) {
+          matches = null;
+        } else {
+          const found = [];
+          for (let i = 0; i < data.length; i++) {
+            const row = data[i];
+            if (message.kind && row[1] !== message.kind) continue;
+            const cells = field === null ? row : [row[field]];
+            const values = cells.map(value => value.toLowerCase());
+            const hit = !query || (message.exact
+              ? values.some(value => value === query)
+              : tokens.every(token => values.some(value => value.includes(token))));
+            if (hit) found.push(i);
+          }
+          matches = Uint32Array.from(found);
+        }
+        self.postMessage({ type: 'results', generation, count: matches ? matches.length : data.length });
+      } else if (message.type === 'slice' && message.generation === generation) {
+        const count = matches ? matches.length : data.length;
+        const rows = [];
+        for (let i = message.start; i < Math.min(count, message.start + message.length); i++) {
+          rows.push(data[matches ? matches[i] : i]);
+        }
+        self.postMessage({ type: 'rows', generation, request: message.request, start: message.start, rows });
+      } else if (message.type === 'csv') {
+        const escape = value => /[",\r\n]/.test(value) ? '"' + value.replace(/"/g, '""') + '"' : value;
+        const rows = [['PLANLABEL', 'DESCRIPTION', 'REFERENCE'], ...data];
+        const csv = '\uFEFF' + rows.map(row => row.map(escape).join(',')).join('\r\n') + '\r\n';
+        self.postMessage({ type: 'csv', blob: new Blob([csv], { type: 'text/csv;charset=utf-8' }) });
+      }
+    } catch (error) {
+      self.postMessage({ type: 'error', message: String(error) });
+    }
+  };
+</script>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const meta = JSON.parse($('metadata').textContent);
+  const format = number => number.toLocaleString('en-AU');
+  const controls = ['query', 'field', 'kind', 'exact', 'clear', 'download'];
+  const viewport = $('viewport');
+  const rowHeight = 40, maxHeight = 8000000;
+  let worker, total = 0, count = 0, generation = 0, request = 0;
+  let ready = false, searching = false, timer, frame, position = 0;
+  $('source').textContent = `NSW Land Registry Services · ${meta.source_version} · ${format(meta.row_count)} entries`;
+  $('notice').textContent = meta.source_notice;
+  for (const [kind, amount] of Object.entries(meta.record_types)) {
+    const option = document.createElement('option');
+    option.value = kind;
+    option.textContent = `${kind} (${format(amount)})`;
+    $('kind').append(option);
+  }
+  function fail() {
+    $('error').textContent = 'The index could not load. Try reopening it in a current Chrome, Edge or Firefox browser, or open the original workbook.';
+    $('error').hidden = false;
+    $('status').textContent = 'Index unavailable';
+    $('range').textContent = '';
+    controls.forEach(id => $(id).disabled = true);
+  }
+  function visibleRows() { return Math.max(1, Math.floor(viewport.clientHeight / rowHeight)); }
+  function renderWindow() {
+    frame = null;
+    if (!ready || searching || !count) return;
+    const visible = visibleRows();
+    const compressed = count * rowHeight > maxHeight;
+    const maximum = Math.max(0, count - visible);
+    const start = compressed
+      ? Math.min(maximum, Math.floor(viewport.scrollTop / Math.max(1, viewport.scrollHeight - viewport.clientHeight) * maximum))
+      : Math.min(maximum, Math.floor(viewport.scrollTop / rowHeight));
+    position = compressed ? viewport.scrollTop : start * rowHeight;
+    worker.postMessage({ type: 'slice', generation, request: ++request, start, length: visible + 3 });
+  }
+  function scheduleRender() {
+    $('head-scroll').scrollLeft = viewport.scrollLeft;
+    if (!frame) frame = requestAnimationFrame(renderWindow);
+  }
+  function search() {
+    if (!ready) return;
+    clearTimeout(timer);
+    generation++;
+    searching = true;
+    $('table').setAttribute('aria-busy', 'true');
+    $('status').textContent = `Searching ${format(total)} entries…`;
+    $('range').textContent = '';
+    worker.postMessage({ type: 'search', generation, query: $('query').value, field: $('field').value, kind: $('kind').value, exact: $('exact').checked });
+  }
+  $('filters').addEventListener('submit', event => { event.preventDefault(); search(); });
+  $('query').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150); });
+  ['field', 'kind', 'exact'].forEach(id => $(id).addEventListener('change', search));
+  $('clear').addEventListener('click', () => {
+    $('query').value = ''; $('field').value = 'all'; $('kind').value = ''; $('exact').checked = false;
+    search(); $('query').focus();
+  });
+  document.addEventListener('keydown', event => {
+    if (ready && (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'f') {
+      event.preventDefault(); $('query').focus(); $('query').select();
+    }
+  });
+  viewport.addEventListener('scroll', scheduleRender, { passive: true });
+  viewport.addEventListener('keydown', event => {
+    if (event.key === 'Home' || event.key === 'End') {
+      event.preventDefault(); viewport.scrollTop = event.key === 'Home' ? 0 : viewport.scrollHeight;
+    }
+  });
+  new ResizeObserver(scheduleRender).observe(viewport);
+  $('download').addEventListener('click', () => {
+    $('download').disabled = true; $('download').textContent = 'Preparing CSV…';
+    worker.postMessage({ type: 'csv' });
+  });
+  try {
+    const workerURL = URL.createObjectURL(new Blob([$('worker-code').textContent], { type: 'text/javascript' }));
+    worker = new Worker(workerURL);
+    URL.revokeObjectURL(workerURL);
+    worker.onerror = fail;
+    worker.onmessage = ({ data: message }) => {
+      if (message.type === 'ready') {
+        ready = true; total = message.total;
+        if (total !== meta.row_count) { fail(); return; }
+        controls.forEach(id => $(id).disabled = false);
+        search();
+      } else if (message.type === 'results' && message.generation === generation) {
+        searching = false; count = message.count;
+        $('table').setAttribute('aria-busy', 'false');
+        $('table').setAttribute('aria-rowcount', String(count + 1));
+        $('status').textContent = `${format(count)} ${count === 1 ? 'entry' : 'entries'}${count === total ? '' : ` of ${format(total)}`}`;
+        $('empty').hidden = count !== 0;
+        $('spacer').style.height = Math.min(count * rowHeight, maxHeight) + 'px';
+        $('rows').replaceChildren(); viewport.scrollTop = 0;
+        if (!count) { $('range').textContent = ''; } else { scheduleRender(); }
+      } else if (message.type === 'rows' && message.generation === generation && message.request === request) {
+        const fragment = document.createDocumentFragment();
+        message.rows.forEach((cells, offset) => {
+          const row = document.createElement('div');
+          row.className = 'data-row'; row.setAttribute('role', 'row');
+          row.setAttribute('aria-rowindex', String(message.start + offset + 2));
+          cells.forEach(value => {
+            const cell = document.createElement('div');
+            cell.setAttribute('role', 'cell'); cell.textContent = value; row.append(cell);
+          });
+          fragment.append(row);
+        });
+        $('rows').style.transform = `translateY(${position}px)`;
+        $('rows').replaceChildren(fragment);
+        const intersecting = Math.ceil((viewport.scrollTop - position + viewport.clientHeight) / rowHeight);
+        const last = Math.min(count, message.start + intersecting);
+        $('range').textContent = `Rows ${format(message.start + 1)}–${format(last)} of ${format(count)}`;
+      } else if (message.type === 'csv') {
+        const url = URL.createObjectURL(message.blob);
+        const link = document.createElement('a');
+        link.href = url; link.download = 'plan-cross-reference-index.csv'; link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        $('download').disabled = false; $('download').textContent = 'Download all records as CSV';
+      } else if (message.type === 'error') { fail(); }
+    };
+    worker.postMessage({ type: 'init', payload: $('index-data').textContent.trim() });
+    $('index-data').remove();
+  } catch (error) { fail(); }
+})();
+</script>
+</body>
+</html>
