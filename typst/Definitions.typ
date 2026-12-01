@@ -142,3 +142,127 @@ A writ is a formal written order issued by a court or other legal authority dire
 
 Note that a writ issued by a Court does not create an interest in land: see section 105(1) Real Property Act 1900. A writ cannot be recorded on the common property folio of a strata scheme (section 32(4) Strata Schemes Development Act 2015). 
 ]
+
+#definition("Memorandum")[
+  A memorandum is a public notice registered at LPI stating terms of an easement. Eg Ausgrid
+]
+
+#definition("Easement")[
+  An easement is a right applying over land, granted for a specific purpose to benefit another parcel of land or an authority. The burdened land is known as the servient tenement, while the land that benefits from the easement is known as the dominant tenement. Easements are typically created to allow access for utilities, drainage, or other services across private property. For example, a drainage easment that allows water to flow one property to another.
+
+  Easements fall into two categories:
+  - Private easement made by the agreement between the owners of two or more parcels of land created by a dealing or registration of a plan. 
+  - Easements in gross are created in favour of a perscribed authority (being crown, council or other government authority). An easement in gross does not require a dominant tenement and the right to release, vary or modify easements in gross is vested in the creating authority.
+]
+
+#definition("Restriction")[
+  A restriction is a condition placed on the land for the owner to not use the land in a specified purpose or in a specific manner. A restriction must be negative in nature and may not impose a duty to do any positive act. The terminology of a restriction depends on the manner of creation. 
+  
+  A restriction on the use of land may be:
+  - created between private parties by means of a ceed of covenant pursuant to section 88 Conveyancing Act 1919.
+  - created between private parties by means of a section 88B lodged with a plan 
+  - created where the dominant tenement and the servient tenement are Real Property Act land and are held by the same registered proprietor, see section 46A Real Property Act 1900. A Transfer granting easement etc over own land form may be used where the restriction affects all of the land in the servient tenement title or comprises a site with boundaries parallel or perpendicular to the title boundaries. A full plan of survey and section 88B instrument must be lodged in all other instances
+- imposed by a prescribed authority on its own Order affecting:
+   - land vested in itself (section 88D Conveyancing Act 1919) or
+   - land not vested in itself (section 88E Conveyancing Act 1919).
+   Such an Order must identify the land affected by the restriction, specify the terms of the restriction, and specify the prescribed authority imposing the restriction.
+
+- and other ways, see community title schemes, strata schemes, and other legislation.
+Additional knowledge:
+- modification or variation of a restriction on the use of land created pursuant to sections 88, 88D or 88E Conveyancing Act 1919
+- release or extinguishment of a restriction on the use of land created pursuant to section 88 Conveyancing Act 1919
+- release or extinguishment of a restriction on the use of land created pursuant to sections 88D or 88E Conveyancing Act 1919:
+  -  by way of a dealing, or
+  -  by way of a section 88B instrument lodged with a plan. 
+
+]
+
+#definition("Covenant")[
+A covenant is a form of agreement that creates an obligation.  If the covenant affects land it remains in force regardless of any change of proprietorship. Ie a covenant is an agreement that is registered on the title of a parcel of land. The covenant may restrict the way the land can be used or specify that the landowner must conduct a certain activity.
+
+A restrictive covenant, also known as a negative covenant, creates an obligation to refrain from doing something.
+
+A positive covenant creates an obligation to do something.  Only a prescribed authority can create a positive covenant pursuant to s88D or s88E Conveyancing Act 1919.  A positive covenant created in favour of a prescribed authority may not have land benefited by the covenant. See Part 6 Conveyancing Act 1919.
+
+A covenant may be created during the sale of the land as it is transferred to the new owner, or by the registration on the land title under s88B of the Conveyancing Act 1919.
+
+A covenant can be created by a developer, or between neighbours, or be required to be created by the conditions of a development consent from Council. The written terms of the covenant identify
+who benefits from the covenant and which landowner is burdened.
+
+There are many different ways in which a covenant may restrict the use of land or require a landowner to conduct certain activities, including:
+- restrictions on building within a certain building envelope or under a certain building height
+- restrictions on using certain building materials or a requirement to use certain materials
+- requirements to maintain stormwater devices, on site sewerage systems or boundary fences
+
+Under section 81A of the Real Property Act 1900 you may apply to the Registrar General to
+extinguish a restrictive covenant where the restrictive covenant is more than 12 years old and it
+involves building materials, fencing or the value of structures.
+Under section 81J of the Real Property Act 1900 you may also apply to the Registrar General to
+extinguish another kind of restrictive covenant where:
+- any time limit in the covenant as expired, or
+- the land benefited and burdened by the covenant has been consolidated, or
+- the covenant does not affect the land, or
+- there is no specific land benefiting from the covenant, or
+- the land benefiting from the covenant cannot be identified and the covenant was created before 1 July 1920, or
+- the covenant has no practical value or application
+
+See sections 81A, 81J, 88E, 88D, 89(8) of the conveyancing Act 1919.
+
+
+
+]
+
+
+
+#definition("Profit a Prendre")[
+  A profit à prendre is a right to take from the land owned by another person part of the natural produce grown on that land or part of the soil, earth or rock comprising the land. Like an easement, a profit à prendre may be enjoyed as a benefit to other land or it may exist in gross (i.e., without having a dominant tenement).
+
+  Examples of profit à prendres include rights to:
+
+  - graze stock
+-    plant and harvest crops
+-   quarry stone, sand or gravel or
+-    take timber
+
+A profit à prendre may be created over Torrens Title land by section 88B Conveyancing Act 1919 (see below) or by inclusion in a transfer, lease (see 47(2)-(4) Real Property Act 1900), mortgage (see 56(4)-(6) Real Property Act 1900) or resumption.
+
+
+A profit à prendre may also be created over land under any title system by the registration of a plan under section 88B Conveyancing Act 1919. In this case the section 88B instrument accompanying the plan must clearly indicate that is intended to create a profit à prendre with the terms and conditions set out in Part 2 of the section 88B instrument.
+
+If it is intended to create a profit à prendre over part of an existing parcel it will be necessary to define the affected site in a suitable plan. The plan may be either:
+
+    - a plan of survey registered as a deposited plan or
+    - a compiled plan:
+        - annexed to a dealing or
+        - lodged as a deposited plan
+
+]
+
+#definition("Riparian Rights to Water")[
+  At common law, riparian rights are the rights of landowners whose property is adjacent to a watercourse (river, stream, or lake) to make ordinary non-interfering use of the water.
+
+  However, riparian rights are subject to regulations and restrictions imposed by local authorities and environmental laws. For example, These rights have been considerably reduced by the Water Management Act 2000. Under this act, the state controls all rivers, lakes and aquifers and under section 393, all common law rights such as taking water are abolished. Riparian owners can still access water without a license for domestic use.
+]
+
+#definition("Drainage Rights")[
+
+An owner of land is obliged to accept, and is entitled to have, water pass through a watercourse on their property. This is known as the common law rights of riparian owners in respect of natural watercourses.
+The common law rights of riparian owners in respect of natural watercourses do not apply to artificial watercourses. Specifically, a landowner has no natural riparian right to construct a watercourse and drain water through a neighbour’s land. Equally, an owner of neighbouring land has no obligation to accept water onto its land from an artificial watercourse
+
+
+As a general rule, an owner of higher land may allow surface water (runoff) to drain naturally onto lower land. This right to drain surface runoff is limited and does not extend to: 
+- water that has fallen naturally onto the higher ground but has been artificially accumulated or
+- water that has been artificially channelled from the higher land onto the lower land
+An owner of higher land must obtain permission to discharge concentrated flows onto lower land or must obtain rights to do so via an easement.
+Even though there is no action against the owner of the higher land with respect to natural, surface runoff, the owner of the lower land is not bound to receive that surface runoff.
+An owner of lower land can, in some cases, erect barriers to hold back water from higher land, provided the owner of the lower land uses reasonable care and skill and does no more than is necessary to reasonably protect the lower land. Whether the owner of the lower land has used reasonable care and skill and does no more than is necessary to reasonably protect the lower land will be a matter of fact and degree and depend largely on the circumstances of each case
+
+]
+
+#definition("Rights of Support of Land")[
+Generally entitles the owner to have their land supported by the adjoining owner.
+
+Duty of care in relation to the 'right of support for land:
+
+ -  Section 177 Conveyancing Act 1919 provides that, for the purposes of the common law of negligence, a duty of care exists in relation to the right of support for land in its natural state. This means that a person cannot do anything in relation to land which would remove the support afforded to any other land (the supported land). However, this duty of care may be excluded or modified by express agreement between the person on whom the duty lies and the person to whom the duty is owed. See section 177(5) Conveyancing Act 1919.
+]

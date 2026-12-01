@@ -57,7 +57,7 @@
   #figure(
     pyramidal-charting(),
     kind: image,
-    caption: [Pyramidal charting system: primary application numbers in blue ink and parcel borders in green ink.],
+    caption: [Example of primary application numbers in blue ink and parcel borders in green ink.],
   ) <fig:primary-application-pyramidal>
 
   #figure(

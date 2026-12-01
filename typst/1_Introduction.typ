@@ -983,7 +983,7 @@ Are issued land from the crown. Ownership was proven by a document known as a cr
 = Rights and Interests in land (Including creation and types)
 
 For this section you should refer to definitions of the following terms:
-#term("Caveat"), #term("Writ"),#term("Memorandum"), #term("Easements"), #term("Restrictions"), #term("Covenants"), #term("Profit a Prendre"), #term("Riparian Rights to Water"),  #term("Drainage Rights"),  #term("Rights of Support of Land"), #term("Equitable Interests"),
+#term("Caveat"), #term("Writ"), #term("Memorandum"), #term("Easement"), #term("Restriction"), #term("Covenant"), #term("Profit a Prendre"), #term("Riparian Rights to Water"),  #term("Drainage Rights"),  #term("Rights of Support of Land"), #term("Equitable Interests"), the #term("Native title Act 1993"), #term("Mining and Mineral Rights").
 
 
 
