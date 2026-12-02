@@ -265,4 +265,36 @@ Generally entitles the owner to have their land supported by the adjoining owner
 Duty of care in relation to the 'right of support for land:
 
  -  Section 177 Conveyancing Act 1919 provides that, for the purposes of the common law of negligence, a duty of care exists in relation to the right of support for land in its natural state. This means that a person cannot do anything in relation to land which would remove the support afforded to any other land (the supported land). However, this duty of care may be excluded or modified by express agreement between the person on whom the duty lies and the person to whom the duty is owed. See section 177(5) Conveyancing Act 1919.
+
+
+]#definition("Equitable Interests")[
+  An equitable interest is recognised by the courts of equity that allows a person to benefit from, control or insist in a particular outcome in relation to property, even when someone else holds the legal title.
+  An equitable interest is not visible on title unless it is lodged as a caveat or similar notice. A court is the enforcing body for equitable interests and is proved by documents, payments, conduct or surrounding facts. For example, you sign a binding contract to buy land and you hold an equitable interest in it until settlement hands you legal title. This is the classic equitable interest in real estate. It’s also why buyers can caveat a property between exchange and settlement.
+
+]
+
+
+#definition("Native Title Act 1993")[
+ It is an overriding #term("statutory law") that recognises the rights and interests of Aboriginal and Torres Strait Islander people in land and waters according to their traditional laws and customs. The Act was passed in 1993 and established a process for claiming and recognising native title over lands and waters. 
+
+ Native title which constitutes an interest in land would be binding on land even though not recorded in the relavant folio of the Register. Where a grant is made under the _Aboriginal Land Rights Act 1983_ subject to undetermined native title interests, those interest would be preserved against the land.
+
+In most cases, native title is found to exist alongside other non-Indigenous property rights, such as pastoral leases. This form of native title is referred to as non-exclusive native title because others also have rights to the land. Non-exclusive native title rights may include the right to access, hunt and camp on traditional country, but not the right to control access to, and use of, an area.
+
+Native title is often described as a ‘bundle of rights’ in land, meaning a collection of rights. These rights may include the right to camp, hunt, use water, hold meetings, perform ceremony and protect cultural sites. It is important to note that native title only recognises the right to perform certain activities which come from traditional laws and customs but does not recognise those traditional laws and customs themselves. The types of rights that are recognised in a native title determination depends on the particular laws and customs of the native title claim group, and what they can prove.  
+
+Native title is inalienable, meaning it cannot be sold or transferred freely, and can only be surrendered to the Crown (or extinguished). However, there are some options for non-extinguishing leasing of native title lands.  
+
+In some cases, native title rights may include possession of an area to the exclusion of all others. These are called exclusive possession native title rights which are valued like freehold title and provide similar rights. However, unlike freehold title, exclusive native title rights do not amount to full legal ownership of land or waters and they cannot be sold.
+
+Note that in land granted to Local Aboriginal Land Councils (LALCs) or the NSW Aboriginal Land Council under the Aboriginal Land Rights Act 1983 (NSW) is a different system. Land Councils hold freehold ("fee simple") title over granted land and can sell or deal with it subject to statutory conditions and restrictions.
+
+You can search the native title register here: https://www.nntt.gov.au/search-the-registers/native-title-register 
+
+ - History: Native title was first recognised in Australian law following a claim lodged in 1982 with the High Court of Australia by a group of Meriam people from the Eastern Torres Strait. They sought recognition of their peoples’ occupation and exclusive possession of Mer (Murray Island) according to their own laws and customs since before British sovereignty. Famously, Eddie Koiki Mabo was the first named plaintiff in the case. Ten years after the claim was lodged, in 1992, the High Court upheld the claim by the Mabo plaintiffs. The landmark judgement in Mabo v Queensland (No 2) (1992), acknowledged the pre-existing native title rights and interests of the Meriam people in Murray Island.
+]
+
+
+#definition("Mining and Mineral Rights")[
+  Exists unless there was a reservation of exception of minerals by statute, crown grant or instrument or resumption. Various minerals were always reserved by the crown even if not stated (gold, silver, etc.)
 ]

@@ -983,10 +983,40 @@ Are issued land from the crown. Ownership was proven by a document known as a cr
 = Rights and Interests in land (Including creation and types)
 
 For this section you should refer to definitions of the following terms:
-#term("Caveat"), #term("Writ"), #term("Memorandum"), #term("Easement"), #term("Restriction"), #term("Covenant"), #term("Profit a Prendre"), #term("Riparian Rights to Water"),  #term("Drainage Rights"),  #term("Rights of Support of Land"), #term("Equitable Interests"), the #term("Native title Act 1993"), #term("Mining and Mineral Rights").
+#term("Caveat"), #term("Writ"), #term("Memorandum"), #term("Easement"), #term("Restriction"), #term("Covenant"), #term("Profit a Prendre"), #term("Riparian Rights to Water"),  #term("Drainage Rights"),  #term("Rights of Support of Land"), #term("Equitable Interests"), the #term("Native Title Act 1993"), #term("Mining and Mineral Rights").
+
+
+= Notations on title and their meaning
+
+The components of a title include:
+- Number (Folio), in this case is 5087/1235166
+- Search date, time, Edition number and date of edition, in this case it is the 4th edition issued on the 4/2/2022. The search date and time is redacted. At the search date, the state guarantees what is shown on title is correct. This is called indefeasibility of the title, where the state will reimburse if errors arise.
+
+- Land description
+- First Schedule:
+ - Registered proprietors, tenancy details (joint tenants or tenants in common) and a dealing reference. In this case, registered proprietors are WR98 Holdings Pty Ltd. The dealing can be searched by the reference number which in this case is AR863217.
+- Second Schedule:
+ - Includes reservations, encumbrances, exclusions, caveats, limited, qualified, easements and covenants. In this case there is a reservation and condition in the crown grant. See the original crown grant for the full details. Additional information can be found in <ConditionsInCrownGrants>
+ - Two covenants and two positive covenants. The first two covenants can be searched by a dealing search and the other two are shown on the DPs.
+- Notations:
+ - Unregistered dealings, priority notices or any other proposed interests in the property. In this case a plan of proposed easement is shown.
+
+A title can relate to one parcel of land with a folio identifier (generally the Lot/DPNumber), or many parcels of land which is an auto consol.
+The title can relate to a stratum parcel.
 
 
 
+#figure(
+  caption: [Example of a title with notations.],
+
+  block(
+    width: 70%,
+    image("/Appendicies/images/title-notations.png"),
+  ),
+) <fig:title-notations>
+
+
+== Exceptions, Reservations and Conditions in Crown Grants <ConditionsInCrownGrants>
 
 
 
