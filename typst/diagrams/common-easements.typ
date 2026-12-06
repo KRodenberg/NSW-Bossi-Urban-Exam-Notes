@@ -116,7 +116,7 @@
       #set par(justify: false, first-line-indent: 0pt, spacing: 0pt, leading: 0.45em)
       #set align(left)
 
-      #text(size: 17pt, weight: "bold")[Common forms of easement]
+      #text(size: 12pt, weight: "bold")[Common forms of easement]
       #v(4pt)
       #text(size: 9pt)[Solid lines: lot boundaries. Paired dashed lines: easement site.]
       #v(15pt)
@@ -167,13 +167,9 @@
       )
 
       #v(11pt)
-      #text(size: 7.6pt, fill: rgb("#444444"))[
-        Source: #link(source-url)[NSW Registrar General’s Guidelines, “Easements”],
-        “Common forms of easement”. \
-        Page updated July 2026; checked 6 December 2026.
-      ]
+
     ],
-    caption: [Common forms of easement, redrawn from the NSW Registrar General’s Guidelines. Not to scale.],
+    caption: [Common forms of easement, from the NSW Registrar General’s Guidelines.],
     kind: image,
     supplement: [Figure],
   )
