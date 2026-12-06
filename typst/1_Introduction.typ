@@ -1,5 +1,6 @@
 #import "lib.typ": ieee, definition, term
 #import "diagrams/primary-applications.typ": primary-application-figures
+#import "diagrams/common-easements.typ": common-easements
 #import "@preview/fletcher:0.5.8" as fletcher: diagram, node, edge
 #import "@preview/gantty:0.4.0": gantt
 #import "@preview/lilaq:0.5.0" as lq 
@@ -988,8 +989,8 @@ For this section you should refer to definitions of the following terms:
 
 = Notations on title and their meaning
 
-The components of a title include:
-- Number (Folio), in this case is 5087/1235166
+There are various components of a title, for this demonstration an existing title is shown in @fig:title-notations. :
+- Number (Folio), in this case is 5087/1235166 
 - Search date, time, Edition number and date of edition, in this case it is the 4th edition issued on the 4/2/2022. The search date and time is redacted. At the search date, the state guarantees what is shown on title is correct. This is called indefeasibility of the title, where the state will reimburse if errors arise.
 
 - Land description
@@ -1018,8 +1019,71 @@ The title can relate to a stratum parcel.
 
 == Exceptions, Reservations and Conditions in Crown Grants <ConditionsInCrownGrants>
 
+The Crown grants each form a record of the initial land dealing and provide details including the location, description of the land and applicable reservations and conditions. 
+
+=== Exceptions
+
+Exceptions refers to something retained by the government at the time of the grant. It includes reserves of gold, silver and other miners, land below a specified depth, roads, railways, reserves and driftways and land 30.48 metres (100 feet) from Mean High Water Mark of tidal water. In other words, under an exception, no part of the excepted land is passed with the grant. As an example, the 30.48 m (100 foot) reservations of land above the Mean High Water Mark
+(MHWM) are exceptions. 
+
+=== Reservations
+
+Reservations include reserving land for minder, etc to construct birdges, roads, railways, etc, through land and to take timer or other natural produce for the repair of bridges and other public works. Reservations are placed over the granted lands with the Crown
+retaining a right to take back the specified land or property if and when required. It is not
+uncommon for reservations to have been wrongly used as exceptions. Titles deriving from the
+original grant show as a second schedule notification the continuation of reservations and
+conditions of the grant. 
+
+Other examples of reservations include:
+- reservations of Gold and Silver which are reserved to the crown.
+- reservations of Coal, all coal mines were reserved to the crown. It was abolished and restablished from time to time but currently all coal is reserved to the crown. See _Coal Acquisition Act 1981_ and _Coal Ownership (Restitution) Act 1990_
+- reservations of petroleum, helium and carbon dioxide exisitng in a natural state on or below the surface of any land is the property of the Crown regardless of when the Crown Grant was made. See _Petroleum (Onshore) Act 1991_ and _Petroleum (Onshore) Amendment Act 1998_
+- 30.48m from MHWM reserves a part of land in whcih the natural boundary is subject to accretion and erosion. The landward boundary should therefore not be affected and should be established on the date of the grant. MHWM is the line between the high tides at ordinary spring
+and neap ties. Spring tide means sun and moon on same line, neap means sun and moon are at 90
+degrees to each other.
+
+=== Conditions
+
+Conditions in the crown grant impose positive or negative obligations or other conditions on the grantee and assigns. An example would be a condition that the grant is made subject to: 
+- rights of access for the purpose of searching for and obtaining the reserved minerals in any part of the land
+-  rights for access and for pipe-lines works and other purposes necessary for obtaining and conveying on and from the said land any of the reserved minerals which is oblained in any part of the said land:
+- the right to resume the said land for mining purposes pursuant to section 205 of the Land Act 1958
+
+=== Quit Rents
+
+Quit rents are a form of land tax imposed on freehold or leasehold land. They were imposed on crown grants up to 1831 and were often nominal in value. By the Crown Lands (Amendment) Act 1964 the requirement for redemption of the money value was abolished and since then Quit Rents have not been a consideration in the investigation of a Primary Application.
 
 
+
+
+= Easements
+
+See the term #term("Easement") for the difinition of an easement.
+
+== Creation of Easements
+
+=== By registration of a dealing
+
+An easement may be created by the registraion of:
+- Transfer Granting Easement
+- Lease
+- Mortgage
+- Charge
+See LRS guidelines #link("https://rg-guidelines.nswlrs.com.au/deposited_plans/easements_restrictions/creating_new_easements/new_easements")[here.]
+
+=== Implied/Express grant or reservation
+
+Express grants are created by deed or will. Reservatuib iccurs where land is transferrd but the land transferor reserves an easement for their own personal use to allow the continued use of the land for some purpose. Easements may be created via an express grant of an easement over Old System provided it was made by deed. An express reservation may be created in conjunction with a
+transfer of land e.g. the transferor reserves an easement for their use when transferring land to the
+transferee.
+
+Implied easement may have been created in cases where it was "implied" in an Old System conveyance or deed. For example an "easement of necessity" will be implied against the venor where they raintain the surrounding land and the easement is absolutely necessary for the practical use of the dominant tenement. n order to have an implied easement recorded in the Register it is necessary to obtain an instrument or a Court Order (under section 89(3) Conveyancing Act 1919) confirming the existence and terms of the easement. If an easement has been created by implied grant before the land is converted to Torrens Title, the easement will subsist against the servient tenement even though it is not recorded on the title for the land.
+
+=== By statute
+
+Section 88B of the Conveyancing Act 1919 allows for creation of easements, profits à prendre, restrictions on the use of land and positive covenants by the registration of an instrument attached to the plan (a section 88B instrument). The easements or restrictions may be created as part of a plan for subdivision, consolidation, redefinition or alternately, easements may be created by a plan for easement purposes only.
+
+#common-easements() <common-forms-of-easement>
 
 
 
