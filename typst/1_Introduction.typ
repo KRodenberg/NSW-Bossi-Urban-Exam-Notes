@@ -94,7 +94,7 @@ Insert diagram of adverse possession
 
 
 
-== Party Walls
+== Party Walls <Section_PartyWall>
 A part wall is a wall severed vertically and longitudinally with separate ownership of the severed portions, and with cross-easements entitling each of the persons entitled to a partial to have the whole wall continued in such a manner that each building supported thereby shall have the support of the whole wall. Noting that;
 + The wall must extend to the underside of the roof and support the roof and ceiling;
 + The wall can be variable width and may not be vertical;
@@ -1060,6 +1060,66 @@ Quit rents are a form of land tax imposed on freehold or leasehold land. They we
 
 See the term #term("Easement") for the difinition of an easement.
 
+An easement is a right apppurtenant (annexed) to land which allows the owner of that land either to use land of another in a particular manner, or to restrict its use by that other person for a particular extent. It does not allow him or her to take any part of its natural produce or its soil. The land which has the benefit of an easement is called the "dominant Tenement", while the land which is burdered by the easement is called the "Servient Tenement".
+
+Standard easements have a dominant tenement and easements in gross have a servient tenement but do not have a dominant tenement.
+
+== Common forms of Easements
+=== Easements in Gross
+Easements in gross are created without a dominant tenement but are created in favour of the crown or other statutory body. A prescribed authority or statutory body means:
+- the Crown, or
+- A public or local authority constituted by an Act, or
+- A corporation prescribed by the regulations for the purposes of this section.
+
+See the registrat general guideliens for a list of prescribed authorities.
+
+
+=== Cross Easements
+
+At common law, the term "party wall" may imply any one of the following:
+- A wall erected on land of which two adjoining owners are tenants in common;
+- A wall on land divided longitudinally into two strips, one belonging to each of the neighbouring owners;
+- A wall on lond whihc belongs entirely to one of the adjoining owners, but which is subject to a right in the other owner to have it maintained as a dividing wall between the two properties;
+- A wall on alnd divided longitudianlly into two parts, each part being subject to a cross easement in favouyr of the owner of the other part.
+
+==== Cross Easements between 1 January 1931 and 31 July 1996
+
+Section 181B of the Conveyancing Act 1919, whcih applied to instruments executed between 1 January 1931 and 31 July 1996, operated to create "cross easements" for support in respect of walls which were described in instruments or shown in plans as "party walls".
+
+==== Cross Easements since 1 August 1996
+
+A wall must not be shwon on a plan with the expression 'party wall' unless it is intended to create cross easements over that wall. Likewise, cross easements are only created in instances where the words party wall are shown ont he face of the plan. Cross easements in respect of party walls can be created by the registration of:
+- A dealing (by means of cross-easements for support or an application under section 48 of the Real Property Act 1900), or
+- A deposited plan (persuant to either section 88BB or section 181B of the Conveyancing Act 1919.)
+
+The obligation to repair a party wall (assuming no covenants created) is on the owener of the dominant tenement, not on the owner of the servient tenement; in addition, neither owner is liable if, becuase of natural decay or other circumstances beyond the owners control, his or her part of the wall falls into disrepair.
+
+==== Implied and Prescriptive Easements
+
+Under the general law, where an owner of two dwellings sharing a common wall conveys one of the premisi, there will be implied over that dwelling an easement for support of the dwelling retained. In addition, the common law recognises that a prescriptive easement for support may be acquired in respect of a common wall, part of which are in different ownership.
+
+=== Easements over tracks in use
+
+The site of an easement to be created over a track in use must be shown on a plan signed by a registered land surveyor and prepared for registration as a deposited plan.
+The plan should:
+- Show the track as an existing physical feature, but without a diwth
+- Indicate the method used to determine the position of the track as:
+  - Approximate position of centerline of track as determined by aerial photographs, or;
+  - Approximate position of centreline of track as indicated on... (a cadastral map on public record), or;
+  - Approximate position of centrelien of track as recorded in Field Notes.., and
+- Designate the easement e.g. "Right of Way or Right of Carriage Way over track in use" and show approximate connections to parcel boundaries.
+
+=== Rights arising under easements
+
+For an express grant of an easement, the dominant owner has only such rights as are to be found expressly or necessary implication in the terms of the grant. The serivent owner has all the rights of an owner, except those which are inconsistent with the excercise by the dominant owner of the rights expressly or by necessary implication conferred on him by the rights of the grant.
+
+The primary rule is that the rights ocnferred by a grant are to be ascertained from the words and expressions used in the instrument (and plan) creating the easement. However, where the provisions of a document are contradictory, but the instrument otherise evendences the real intention of the parties, the intention prevails over the words.
+
+#common-easements() <common-forms-of-easement>
+
+
+
+
 == Creation of Easements
 
 === By registration of a dealing
@@ -1073,18 +1133,165 @@ See LRS guidelines #link("https://rg-guidelines.nswlrs.com.au/deposited_plans/ea
 
 === Implied/Express grant or reservation
 
-Express grants are created by deed or will. Reservatuib iccurs where land is transferrd but the land transferor reserves an easement for their own personal use to allow the continued use of the land for some purpose. Easements may be created via an express grant of an easement over Old System provided it was made by deed. An express reservation may be created in conjunction with a
+Express grants are created by deed or will. Reservation iccurs where land is transferrd but the land transferor reserves an easement for their own personal use to allow the continued use of the land for some purpose. Easements may be created via an express grant of an easement over Old System provided it was made by deed. An express reservation may be created in conjunction with a
 transfer of land e.g. the transferor reserves an easement for their use when transferring land to the
 transferee.
 
 Implied easement may have been created in cases where it was "implied" in an Old System conveyance or deed. For example an "easement of necessity" will be implied against the venor where they raintain the surrounding land and the easement is absolutely necessary for the practical use of the dominant tenement. n order to have an implied easement recorded in the Register it is necessary to obtain an instrument or a Court Order (under section 89(3) Conveyancing Act 1919) confirming the existence and terms of the easement. If an easement has been created by implied grant before the land is converted to Torrens Title, the easement will subsist against the servient tenement even though it is not recorded on the title for the land.
 
+=== By Presctiption
+
+Prescription occurse where there is a continued use or excersise of a right over land in a manner consistent with the characteristics of an easement.
+Under old system title, the doctorine of "lost modern grant", states that where a right in the nature of an easement has been enjoyed for a sufficiently long period, the law may presume that it was originally the subject of a valid grant and that the "express" grant has been lost. he legal recognition of this kind of right depends ultimately upon the acquiescence of the servient owner. Accordingly, there must be proof that the servient owner knew, or ought to have known, of the exercise of the right, was under no legal disability to make a grant of the right and did not take steps to prevent or limit the acts of user. 
+
+Under Torrents Title, the register does not recognise prescripting easements on title. Any prescriptive easement in existence when the servient tenement is converted to Torrens Title will remain effective even though not recorded in the Register. To register a subsisting prescriptive easement on the Register, it is necessary to register an instrument (with agreement from both parties) or a Court Order confirming the existence, nature and extent of the easement.
+
 === By statute
 
 Section 88B of the Conveyancing Act 1919 allows for creation of easements, profits à prendre, restrictions on the use of land and positive covenants by the registration of an instrument attached to the plan (a section 88B instrument). The easements or restrictions may be created as part of a plan for subdivision, consolidation, redefinition or alternately, easements may be created by a plan for easement purposes only.
+Easements which may be created by this method are:
+- Easements Burdening land in the plan appurtenant to:
+  - Existing roads shown in the plan;
+  - Land within or outside the plan or;
+  - Roads created in the plan.
 
-#common-easements() <common-forms-of-easement>
+Easements burdening land in the plan in favour of a prescribed authority (ie the Crown, public or local authority constituted by an Act of Parliament or a corporation prescribed by regulation for the purposes of the section 88A of the Conveyancing Act 1919)
+- Easements burdening land outside the plan appurtenant to:
+ - Land within the plan, or
+ - Roads created in the plan.
 
+Sections 88BB and 181B of the Conveyancing Act 1919 and Section 48 of the Real Property Act 1900 states that cross easements in respect to party walls may be created by statutory implication. See @Section_PartyWall
+
+Other legislation includes:
+- Division 3 of Part 23 of the Conveyancing Act 1919. A deposited plan and a building
+management statement;
+- Pipeline Legislation;
+-  Strata Titles Legislation;
+-  Government Railways (Amendment) Act 1965;
+-  Transport Administration Act 1988;
+-  Sydney Harbour Tunnel (Private Joint Venture) Act 1987;
+-  Crown Lands Act 1989;
+-  Community Land Development Act 1989;
+-  Western Lands Act 1901;
+- Electricity Legislation Amendment (Transgrid) Act 2000.
+
+===  Court Order
+
+The courts have power to create easements based under the following legislation:
+
+- Encroachment of Buildings Act 1922: As part of its relief undert he Encroachment of Buildings Act 1922, the Land and Environment Court may by its own vested order or by an order directed at the parties in dispute, create an easement to permit the retention of an encroachment on land. For more information see sections 3 and 8 of the act.
+
+- Section 88K of the Conveyancing Act 1919: A court may imporse an easement on land if it is necessary and adheres to other requirements (see hallman for further info.) The court may also make an order over corwn land and the land under ownership of statutory bodies.
+
+- Secton 40 of the Land and Enivornment Court Act 1979: Allows the court to grant an easement where the court grants a development consent and the easement is required for the granding of the development consent.
+
+- Section 89(1) of the Conveyancing Act 1919: In certain cases, the Supreme Court may order the extinguishment and replacement of an easement.
+
+- Easements recognised at Equity: An easement may be granted by the court and includes the rights to have an obligation enforced or to have an implied easement created.
+
+
+
+== Variation of easements
+
+Where alnd burdened by an easement is under Old System, the easement may be varied by deed betweent he parties to the easement.
+
+If the land burdened by a registered easement is under the Real Property Act, the terms or site of the easment may be varied by a registered dealing in the approved form, or by such a dealing and a plan registered or recorded undert the Conveyancing Act 1919. The dealing and plan are to be signed by each person having a registered estate or interest in the land burdened and benefited by the easement. Similar provisions apply in respect to the variation of the terms of a covenant imposed under section 88BA of the Conveyancing Act for the maintenance and repair of an easement site.
+
+Under section 89 of the Conveyancing Act 1919, the termsor site on an easement by be modified by court order.
+
+== Extinguishment of Easements
+Easements may be extinguished by express or implied release, by opertaion of law, by resumption action and by the order of the court.
+
+=== Express Release
+
+In the case of old system land, en express release may be by deed.
+
+In the case of the Real Property Act a dealing and release under section 46(6) or the application under section 47(6A).
+An easement may also be released uder section 88B of the Conveyancing Act 1919 by registration of a plan indicating an intention to release the easement. Under the Conveyancing and Real Property Amendment Act 2025, these interest can now also be released by way of an 88B section 2A can release an easement, profit à prendre, public restriction or obligation or positive covenant for maintenance or repair.
+
+Easements created in favour of the Crown puruant to Division 5 of Part 4 of the Crown Lands Act 1989 may be released by the Minister, with consent of any holder of the dominant tenement.
+
+=== Implied Release
+
+Common Law rules apply to land under Old System Title. At common law, an implied release may be established by evidence indicating an intention by the owner of the dominant tenement to release the right for example, if the easement was no longer in use by the dominant tenement.
+
+Under Torrent Title, section 49 of the Real Property Act governs the matter. Section 49(5) of the RPA permits the Registrar General to cancel a recording in the register relating to an easement:
+
+- If staisfied that the recording relates to land for whihc the easement has no practical application becuase separate parcels of land that were respectively burdened and benefited by the easement have been consolidated into a single parcel; or
+- If an easement has been released under section 88B of the Conveyancing Act 1919.
+
+Under section 49(1) to (4) of the Real Property Act the Registral General may cancel a recording in the register relating to an easement, if the easement has been abandoned, though conditions apply.
+
+Where an easement has been created by a mortgage or lease of Real Property Act land, a discharge of the mortgage or surrender or expiry of the elase will bring the easement to an end. The easement remains on forclosed land.
+
+=== Operation of Law
+
+Generally, where land comes under the same ownership, easements will be extinguished as the same person cannot benefit and burden their own land. Extinguishment does not occur where the easement is necessay to the dominant tenement, the land is leased or if the ownership is not an estate in fee simple. Note that the merger does not extinguish easements in the Torrens Register automatically. A request to LRS through an 11R form would be required to remove the notation on title.
+
+An easement can be extinguished by the happening of an agreed event which has occurered and an application is made to the Registrar General.
+
+=== Resumption action
+On the resumption of a servient tenement, an easement will be extinguished unless the easement is specifically preserved by the terms of the gazette notice.
+
+Where a resuming authority makes it clear, upon the resumption of a dominant tenement, that the appurteant easement is not to be used, the easement can be treated as released.
+
+=== Court Order
+
+An easement may be modified or wholly or partially extinguished by the court under the provisions of section 89 of the Conveyancing Act 1919 though conditions apply.
+
+
+
+== Statutory Short Forms of Easements
+
+With the aim of assisting surveyors, legal practitioners, councils and the Registrar-General, provision
+has been made in a number of statutes for what are known as short forms of easement. The effect of this is that if a particular term is used in an instrument, the instrument will confer the rights which are set out at greater length in the relevant statute or regulation. These can be found in:
+- CONVEYANCING ACT 1919 - SCHEDULE 8 for regular easements; and
+- CONVEYANCING ACT 1919 - SCHEDULE 4A for easements in gross.
+
+
+
+
+= Boundary Defintion
+
+== History
+
+In 1788-1873 used the Gunter's chain for linear measurement and circumferentor or compass for
+angular work. The first period most boundaries were surveyed on the cardinal directions with easy
+area calculations. From 1873-1970 used the steel riband for linear measurement and the theodolite for angular measurement. The second period introduced traverse and logarithmic tables and mechanical calculators. In 1970-present electronic distance measurement and hand-held calculators. Old surveys prior to 1872 would have significant error in their measurements, only a theodolite can give bearings to less than 10 minutes of arc. Compass we very inaccurate even with the same instrument and surveyor. Circumferentor was used in preference over the theodolite for speed. Circumferentor was prohibited for use in 1872.
+
+=== Marking and Fencing Occupations
+
+Blazed trees were in practice from as early as 1873. From 1853 regulations required stakes to be
+driven into the ground and lockspits. The first requirement of referencing came in 1836 from the
+corner to the reference tree. 1853 requirement for broad arrow and portion number facing the
+corner. 1864 refined to be from the reference to the corner. Local Government Act 1919 ordinance
+32 permanent marks required for public road opened.
+
+
+==== Fencing Occupations
+- Post and Rail - 1850's onwards
+- Plain Wire – 1860’s onwards
+- Barbed Wire – 1880’s onwards
+- Hinge Joint – 1900’s onwards
+- Ring Lock – 1930’s onwards
+- Chainsaws – 1950’s onwards. Look at fence posts for indication of  Chainsaws. Anything prior to this was done with an axe in the field.
+
+
+== Hierachy of Evidence
+The general hierarchy of evidence is:
++ Natural Features;
++ Original Crown marks of grant boundaries;
++ Monuments;
++ Original undistrubed marks in private surveys;
++ Occupations;
++ Measurements.
+
+The Hierarchy established in courts is:
++ Natural feature boundaries;
++ Monumented lines;
++ Old occupations, long undisputed;
++ Abuttals (no hiatus or overlap);
++ Statements of length, bearing and direction.
 
 
 

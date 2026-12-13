@@ -97,11 +97,11 @@
 }
 
 #let panel-title(letter, title) = block(above: 0pt, below: 7pt)[
-  #text(size: 10.5pt, weight: "bold")[(#letter) #title]
+  #text(size: 8pt, weight: "bold")[(#letter) #title]
 ]
 
 #let note(body) = block(above: 6pt, below: 0pt)[
-  #text(size: 8.4pt, body)
+  #text(size: 8pt, body)
 ]
 
 #let common-easements(width: 100%) = {
@@ -116,11 +116,7 @@
       #set par(justify: false, first-line-indent: 0pt, spacing: 0pt, leading: 0.45em)
       #set align(left)
 
-      #text(size: 12pt, weight: "bold")[Common forms of easement]
-      #v(4pt)
-      #text(size: 9pt)[Solid lines: lot boundaries. Paired dashed lines: easement site.]
-      #v(15pt)
-
+  
       #grid(
         columns: (1fr, 1fr), column-gutter: 9mm, row-gutter: 14pt,
         align: left + top,
