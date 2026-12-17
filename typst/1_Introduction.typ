@@ -165,6 +165,22 @@ A new folio was created:
    image("/Appendicies/images/land titling pyramid.png", width: 50%),caption: [The system of land titling in NSW is a pyramidal system. Data on plans has a spatial relationship, and so we must look at charting plans to obtain the full surrounding search for a survey] 
  )
 
+#page(margin: (x: 15mm, top: 12mm, bottom: 15mm))[
+  == Common Notes and Legends of Old Maps
+
+  #figure(
+    image("/Appendicies/images/1914-survey-regulations-page-52.png", height: 245mm),
+    caption: [Map boundary symbols and conventional signs. From the #link("https://www.nsw.gov.au/environment-land-and-water/surveying/surveying-publications-and-reports/1914-nsw-regulations-for-licensed-surveyors")[1914 Survey Regulations], Appendix U, p. 52.],
+  ) <fig:old-map-boundary-symbols>
+]
+
+#page(margin: (x: 15mm, top: 12mm, bottom: 15mm))[
+  #figure(
+    image("/Appendicies/images/1914-survey-regulations-page-53.png", height: 245mm),
+    caption: [Abbreviations for holdings and reserves. From the #link("https://www.nsw.gov.au/environment-land-and-water/surveying/surveying-publications-and-reports/1914-nsw-regulations-for-licensed-surveyors")[1914 Survey Regulations], Appendix V, p. 53. Note that Do means Ditto],
+  ) <fig:old-map-holdings-reserves>
+]
+
 == County Maps
 The largest territorial divisions of land were called counties and the first county in NSW was named Cumberland by Governor Phillip on the birthday of King George III in June 1788. Over the next 60 years NSW was further subdivided into a total of 141 counties.
 
@@ -1292,6 +1308,82 @@ The Hierarchy established in courts is:
 + Old occupations, long undisputed;
 + Abuttals (no hiatus or overlap);
 + Statements of length, bearing and direction.
+
+== Definition of Aligned Roads
+
+Where roads have been aligned or re-aligned, the marks Alignment Post or Pin (AP), Alignment Stone (AS), or Iron Pin (IP) if un disturbed must be used to redifine the kerb line and building lines of the road. Wherever possible, the marks on the same side of the road as the survey should be used, rather than marks in the opposite kerb line. Alignment marks should, in general only be used to define the road in which they were places. When noting the aligned road on a plan, the widths of the carriageway and footpaths should be added on the face of the plan in the format below.
+
+(3.66 - 12.8 - 3.66) or (Aligned 3.66 - 12.8 - 3.66)
+
+If the alignment marks have dissapeared, the position of the kerb line can often be re-established with the aid of the relevant field book. If existing buildings are shown in the field book with a connection to the alignment, they can be used to re-establish the kerb lines by radiation. It is also possible to use the field books of the sewerage detail surveys made by NSW Public Works Advisory (previously known at different times as Department of Public Works, Public Works and Services, Department of Commerce) in Sydney and Newcastle/Maitland. Field traverses in these old surveys often contain radiations and measurements to alignment marks, kerbs, buildings and other features. Detail field books are held by Sydney Water (Sydney region) and State Archives (Newcastle/Maitland region). Initial inquiries should be directed to #text("archiverequests@sydneywater.com.au or info@records.nsw.gov.au") in each case.
+
+If all evidence relating to the street alignment and the kerbs has been destroyed or is unavailable, the street should be fixed from existing reference marks, monuments etc that can be linked to original alignment marks through current and historical plans on public record. In these instances, the surveyor should note on the plan that all the original kerbs, alignment marks etc. have now gone.
+
+=== Examples of Alignment Plans
+
+#figure(
+  image("/Appendicies/images/image.png", width: 80%),
+  caption: [Alignment survey diagrams A and B. Source: #link("https://www.nsw.gov.au/environment-land-and-water/surveying/surveying-publications-and-reports/1914-nsw-regulations-for-licensed-surveyors")[1914 NSW Regulations for Licensed Surveyors]],
+)
+
+#figure(
+  image("/Appendicies/images/image-1.png", width: 80%),
+  caption: [Alignment survey diagrams C, D and E. Source: #link("https://www.nsw.gov.au/environment-land-and-water/surveying/surveying-publications-and-reports/1914-nsw-regulations-for-licensed-surveyors")[1914 NSW Regulations for Licensed Surveyors]],
+)
+
+
+=== Local Government Act 1919 - Ordinance 32 (1922)
+
+The Ordinance proceeds to describe the positions these permanent marks were to be placed in, these being;
+ - Where a triangle is cut off the corner of the intersection of two roads, the mark should be placed opposite to one end of the base line of the triangle and 42"  (3'6") from the alignment.
+ - Where the corner is rounded off, the mark was to be placed opposite the tangent point (42") square from the alignment.
+ - Where the corner is not cut or rounded off the mark was placed at the point of meeting of lines parallel to and 42" from the alignment.
+
+"All permanent marks in a proposed road shall be placed on the same side of such road, and there shall be at least two marks in a proposed road, one at each end thereof"
+
+“The position of every permanent survey mark placed in a proposed public road shall be clearly
+shown by circles in the plan lodged in the Registrar Generals Department and the letters “P.M.” and
+notation “concrete block”, "iron rod”, “iron pipe”, “plug in rock” as the case may require shall be
+written alongside each circle”.
+
+*Amendments in  1933*
+
+In 1933, Ordinance 32 was amended so that all permanent marks were to be placed in the same
+positions as the original ordinance but eighteen inches (1’6") rectangularly from the road boundary
+and not 42" (3’6") as previously.
+Special marks
+These marks are 3 foot 6 inches from the corner or 5 or 20 links depending on the regulations at the
+time.
+
+Note that the permanent marks placed under the 1920 Ordinance, and the amendment of 1933 were not placed to define corners, but like all alignment marks, before and since, were intended only to define the building line.
+
+
+#figure(
+  image("/Appendicies/images/clause5b_ordinanceno32.png", width: 60%),
+  caption: [Ordinance 32 PM marking requirements from 1933-1964 Source: #link("https://www.nsw.gov.au/environment-land-and-water/surveying/surveying-publications-and-reports/marking-landscape")[Marking the Landscape – A Short History of Survey Marking in New South Wales - I. H. Marshall]],
+)
+
+
+*Amendments in  1963*
+
+Where practicable, a permanent mark shall be placed at a suitable distance or road boundary so that the mark is not likely to be distrubed by existing or proposed services and so that the line between adjacent permanent survey marks for any boundary shall be parallel to that boundary.
+
+
+= Road Alignments - Act IV William IV No 11 1883, Crown Roads, Reserved Road, Opening and Closing of Roads
+
+= Common Law
+Prior to
+
+
+
+
+
+
+
+
+
+
+
 
 
 
